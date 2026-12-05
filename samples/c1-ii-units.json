@@ -1,0 +1,18 @@
+{
+  "unit_period": "month",
+  "advances": [
+    {
+      "t": 0,
+      "amount": "6000.00"
+    }
+  ],
+  "payments": [
+    {
+      "t": 1,
+      "f": "19/30",
+      "amount": "200.00",
+      "repeat": 36
+    }
+  ],
+  "disclosed_apr": "11.82"
+}
