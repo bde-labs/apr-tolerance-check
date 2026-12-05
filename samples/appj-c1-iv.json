@@ -1,0 +1,17 @@
+{
+  "advances": [
+    {
+      "date": "2026-01-01",
+      "amount": "10000.00"
+    }
+  ],
+  "payments": [
+    {
+      "date": "2026-05-10",
+      "amount": "385.00",
+      "repeat": 40,
+      "every": "3 months"
+    }
+  ],
+  "disclosed_apr": "8.97"
+}
